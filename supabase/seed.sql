@@ -122,5 +122,5 @@ insert into public.sparee_activity_logs (id, data) values
 on conflict (id) do update set data = excluded.data;
 
 insert into public.sparee_settings (id, data) values
-  ('main', jsonb_build_object('businessName', 'Sparee MO Parts', 'currency', 'USD', 'address', '12 Industrial Avenue, Accra', 'phone', '+233 30 123 4567', 'email', 'accounts@sparee.com', 'logo', '', 'taxRate', 0, 'lowStockThreshold', 8, 'allowNegativeStock', false, 'invoicePrefix', 'INV', 'theme', 'light'))
+  ('main', jsonb_build_object('businessName', 'Macquul Spare Parts', 'currency', 'USD', 'address', '12 Industrial Avenue, Accra', 'phone', '+233 30 123 4567', 'email', 'accounts@sparee.com', 'logo', '', 'taxRate', 0, 'lowStockThreshold', 8, 'allowNegativeStock', false, 'invoicePrefix', 'INV', 'theme', 'light'))
 on conflict (id) do update set data = excluded.data;

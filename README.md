@@ -15,7 +15,7 @@ npm run dev
 2. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `.env.local`.
 3. Restart Vite.
 
-For starter data stored in Supabase, optionally run [`supabase/seed.sql`](supabase/seed.sql) after the schema. Demo sign-ins are `admin` / `admin123` and `seller1` / `seller123`. The seed file uses upserts, so rerunning it refreshes those demo rows.
+For starter data stored in Supabase, optionally run [`supabase/seed.sql`](supabase/seed.sql) after the schema. It uses **Macquul Spare Parts** as the demo business name. Demo sign-ins are `admin` / `admin123` and `seller1` / `seller123`. The seed file uses upserts, so rerunning it refreshes those demo rows.
 
 The app reads its business records from Supabase and writes changes back to their section tables. It does not create demo records or use LocalStorage as a data source. The SQL migrates other records from the previous Supabase state row, removes its known sample records and deletes the old row. If no administrator record exists, the login page explains that the `sparee_users` table needs one.
 

@@ -106,7 +106,7 @@ delete from public.sparee_expenses where id = 'exp-1';
 delete from public.sparee_journal_entries where id = 'jnl-1';
 delete from public.sparee_stock_movements where id = 'mov-1';
 delete from public.sparee_activity_logs where data->>'action' = 'Demo data initialized';
-delete from public.sparee_settings where id = 'main' and data->>'businessName' = 'Sparee MO Parts';
+delete from public.sparee_settings where id = 'main' and data->>'businessName' in ('Sparee MO Parts', 'Macquul Spare Parts');
 
 -- Enable prototype browser access on every section table.
 do $$
