@@ -93,7 +93,7 @@ function App() {
     }
   }
 
-  if (!dbReady) return <div className="database-screen"><div className="database-card"><div className="brand-mark">SM</div><h1>{databaseError ? 'Database connection failed' : 'Connecting to Supabase'}</h1><p>{databaseError || 'Loading your business data...'}</p>{databaseError && <button className="primary-btn" onClick={reconnect}>Try again</button>}</div></div>
+  if (!dbReady) return <div className="database-screen"><div className="database-card"><div className="brand-mark">MP</div><h1>{databaseError ? 'Database connection failed' : 'Connecting to Supabase'}</h1><p>{databaseError || 'Loading your business data...'}</p>{databaseError && <button className="primary-btn" onClick={reconnect}>Try again</button>}</div></div>
   if (!user) return <Login db={db} onLogin={(u) => { sessionStorage.setItem('sparee-user', JSON.stringify(u)); setUser(u) }} />
 
   const logout = () => { sessionStorage.removeItem('sparee-user'); setUser(null) }
@@ -103,7 +103,7 @@ function App() {
     <BrowserRouter>
       <div className="app-shell">
         <aside className={`sidebar ${sidebar ? 'open' : ''}`}>
-          <div className="brand"><div className="brand-mark">SM</div><div><strong>Sparee MO</strong><span>ERP & Accounting</span></div></div>
+          <div className="brand"><div className="brand-mark">MP</div><div><strong>Macquul Spare Parts</strong><span>ERP & Accounting</span></div></div>
           <nav>
             <NavGroup label="Workspace">
               <SideLink to="/" icon={LayoutDashboard}>Dashboard</SideLink>
@@ -185,7 +185,7 @@ function Login({ db, onLogin }) {
     if (!u) return setError('Invalid email, username or password')
     onLogin(u)
   }
-  return <div className="login-page"><div className="login-panel"><div className="login-brand"><div className="brand-mark">SM</div><div><strong>Sparee MO</strong><span>ERP & Accounting</span></div></div><div className="login-card"><h1>Welcome back</h1><p>Sign in to manage your spare parts business</p>{error && <div className="alert error">{error}</div>}{!db.users.length && <div className="alert error">No user accounts are stored in Supabase yet. Add your admin account to sparee_users.</div>}<form onSubmit={submit}><label>Email address or username<input value={email} onChange={e => setEmail(e.target.value)} type="text" autoComplete="username" required /></label><label>Password<input value={password} onChange={e => setPassword(e.target.value)} type="password" autoComplete="current-password" required /></label><button className="primary-btn full" type="submit">Sign in</button></form></div></div><div className="login-art"><div className="art-content"><div className="art-tag">PREMIUM BUSINESS SYSTEM</div><h2>Every part.<br/>Every sale.<br/><span>One platform.</span></h2><p>Inventory, point of sale and accounting designed for modern spare parts businesses.</p></div></div></div>
+  return <div className="login-page"><div className="login-panel"><div className="login-brand"><div className="brand-mark">MP</div><div><strong>Macquul Spare Parts</strong><span>ERP & Accounting</span></div></div><div className="login-card"><h1>Welcome back</h1><p>Sign in to manage your spare parts business</p>{error && <div className="alert error">{error}</div>}{!db.users.length && <div className="alert error">No user accounts are stored in Supabase yet. Add your admin account to sparee_users.</div>}<form onSubmit={submit}><label>Email address or username<input value={email} onChange={e => setEmail(e.target.value)} type="text" autoComplete="username" required /></label><label>Password<input value={password} onChange={e => setPassword(e.target.value)} type="password" autoComplete="current-password" required /></label><button className="primary-btn full" type="submit">Sign in</button></form></div></div><div className="login-art"><div className="art-content"><div className="art-tag">PREMIUM BUSINESS SYSTEM</div><h2>Every part.<br/>Every sale.<br/><span>One platform.</span></h2><p>Inventory, point of sale and accounting designed for modern spare parts businesses.</p></div></div></div>
 }
 
 function PageHeader({ title, subtitle, action }) {

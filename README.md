@@ -1,4 +1,4 @@
-# Sparee MO ERP
+# Macquul Spare Parts
 
 A React and Vite spare-parts inventory, point-of-sale, purchasing and accounting app.
 

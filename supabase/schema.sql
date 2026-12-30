@@ -1,4 +1,4 @@
--- Sparee MO tables. Each app section has its own table; each row keeps the
+-- Macquul Spare Parts tables. Each app section has its own table; each row keeps the
 -- complete record as JSONB so the current React repository can round-trip it.
 -- This policy matches the current client-side login. Replace it with Supabase Auth
 -- and role-aware RLS before storing real customer or financial data.
